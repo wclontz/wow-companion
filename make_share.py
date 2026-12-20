@@ -28,7 +28,8 @@ FILES = ["*.py", "autostart.pyw", "*.html", "*.bat", "ocr.ps1", "requirements.tx
          "dungeons.json", "dungeon_rooms.json", "subzones.json", "zone_bounds.json", "timerfont.json", "map_ids.json",
          "label_fixes.json", "screen_layout.json"]
 SKIP = ["test_*.py", "make_share.py", "import_old_fights.py"]
-DIRS = {"addon/CompanionBeacon": ["CompanionBeacon.lua", "CompanionBeacon.toc"]}
+DIRS = {"addon/CompanionBeacon": ["CompanionBeacon.lua", "CompanionBeacon.toc"],
+        "docs": ["*.jpg"]}                # the README's pictures (made-up player names)
 
 
 def chosen():

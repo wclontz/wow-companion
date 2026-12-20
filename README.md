@@ -6,6 +6,14 @@ or phone on the same Wi-Fi.
 
 Read-only: it reads the game's log files and what is on the screen. It never sends anything to the game.
 
+![The HUD: XP, pace, target, quest log and a small map](docs/hud.jpg)
+
+![The map, drawn from the minimap, with flight points, zone exits and dungeon entrances](docs/map.jpg)
+
+![A dungeon run looked back at: route, bosses, runs and loot](docs/dungeon_run.jpg)
+
+(Player names in the pictures are made up.)
+
 ## Get it
 
 From https://github.com/wclontz/wow-companion: open **Releases** and download the newest `WoWCompanion_….zip`.

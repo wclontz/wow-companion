@@ -30,4 +30,9 @@
 !/addon/CompanionBeacon/CompanionBeacon.lua
 !/addon/CompanionBeacon/CompanionBeacon.toc
 
+# pictures for the README (made from a name-swapped copy of the pages: never a real screenshot)
+!/docs/
+/docs/*
+!/docs/*.jpg
+
 __pycache__/
