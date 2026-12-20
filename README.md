@@ -123,6 +123,12 @@ to do, anything worth knowing.
 - Remove: `python autostart.pyw --uninstall`, delete the `CompanionBeacon` folder from the game's
   `Interface\AddOns`, delete this folder.
 
+## Using it? Say hello
+
+This is a hobby project and GitHub only shows a download count, so I can't tell who is using it. If you set it
+up, a short note at https://github.com/wclontz/wow-companion/discussions (what works, what doesn't, what you
+would like) or a star on the repository is very welcome. Bugs can go to **Issues**.
+
 ## Licence
 
 MIT (see `LICENSE`). A hobby project, not affiliated with or endorsed by Blizzard Entertainment. World of
